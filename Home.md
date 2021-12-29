@@ -1,3 +1,3 @@
 
 ## Commands
-[busfault, bf](Bus-Faults-Command-(busfault,-bf))
+* [busfault](Bus-Faults-Command-(busfault,-bf)) - Run bus fault simulations
