@@ -7,6 +7,21 @@ There is one required flag to run the command, you must provide a input file (`*
 #### `-f, --file`
 Provide the input file in `*.olr` format.
 
+### _Filter Flags_
+Filter flags provide means for filtering the buses which bus fault simulations are performed on. 
+
+#### `-a, --area`
+#### `-z, --zone`
+The `--area` and `--zone` zone flags are straight forward and will only run bus faults on buses with matching area and/or zone numbers. 
+
+#### `--vmin`
+#### `--vmax`
+The `--vmin` and `--vmax` will only run bus faults on buses with nominal bus voltage in kV that falls between these two values. `vmin <= nominalKV <= vmax`
+
+#### `-e, --expression`
+A regular expression pattern which will be matched against the bus name. Only buses whos name is matching the regular expression will be simulated. For more details on the supported regular expression patterns see https://pkg.go.dev/regexp/syntax.
+
+### _Config Flags_
 #### `-c, --conn`
 The fault connection code to be simulated. Connection codes are **not** case sensitive. You may specify more than one fault connection using the `--conn` or `-c` flags. This will result in more than one fault connection being simulated per bus. For example the following `-c ABC -c AG -c BCG` will run a three line to ground, single line to ground (Phase A), and two line to ground (Phase B-C) faults.
 
@@ -28,22 +43,7 @@ Fault connection codes supported:
 
 *3LG = 3 Line-Ground, 2LG = 2 Line-Ground, 1LG = 1 Line-Ground, LL = Line-Line*
 
-### _Filter Flags_
-Filter flags provide means for filtering the buses which bus fault simulations are performed on. 
 
-#### `-a, --area`
-#### `-z, --zone`
-The `--area` and `--zone` zone flags are straight forward and will only run bus faults on buses with matching area and/or zone numbers. 
-
-
-#### `--vmin`
-#### `--vmax`
-The `--vmin` and `--vmax` will only run bus faults on buses with nominal bus voltage in kV that falls between these two values. `vmin <= nominalKV <= vmax`
-
-#### `-e, --expression`
-A regular expression pattern which will be matched against the bus name. Only buses whos name is matching the regular expression will be simulated. For more details on the supported regular expression patterns see https://pkg.go.dev/regexp/syntax.
-
-### _Config Flags_
 #### `-F, --format`
 Specify the output format, currently only supports `csv` value. If `csv` is specified output to the terminal or files will be in csv format. Default is tab delimited output for human readability.  
 
