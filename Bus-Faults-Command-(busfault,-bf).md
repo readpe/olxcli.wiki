@@ -42,7 +42,7 @@ The `--area` and `--zone` zone flags are straight forward and will only run bus 
 The `--vmin` and `--vmax` will only run bus faults on buses with nominal bus voltage in kV that falls between these two values. `vmin <= nominalKV <= vmax`
 
 #### `-e, --expression`
-A regular expression pattern which will be matched against the bus name. Only buses whos name is matching the regular expression will be simulated. For more details on the supported regular expression patterns see https://pkg.go.dev/regexp/syntax.
+A regular expression pattern which will be matched against the bus name. Only buses whose name is matching the regular expression will be simulated. For more details on the supported regular expression patterns see https://pkg.go.dev/regexp/syntax.
 
 ### _Config Flags_
 #### `-F, --format`
@@ -63,7 +63,7 @@ Output values as sequential components.
 ### Examples
 Examples are provided for illustrative purposes, refer to the help menu using `--help` to get the most up to date information on command usage.
  
-**Example:** 1LG (Phase A) faults on all buses whos name begins with "N"
+**Example:** 1LG (Phase A) faults on all buses whose name begins with "N"
 ```bash
 olxcli bf -f SAMPLE09.OLR -c AG -e ^N
 ```
@@ -74,7 +74,7 @@ Fault Description                                                 Bus Number  Bu
 1. Bus Fault on:          10 NEW HAMPSHR      33.  kV 1LG Type=A  10          NEW HAMPSHR  33.00   0.00         0.0     18.77        -120.3  18.73        116.6   8864.15     -90.6   0.00        -29.7   0.00        -153.9
 ```
 
-**Example:** 1LG (Phase C) and 2LG (Phase B-C) faults on all buses whos name ends with "E", and whos nominal voltage is 60 kV or higher
+**Example:** 1LG (Phase C) and 2LG (Phase B-C) faults on all buses whose name ends with "E", and whose nominal voltage is 60 kV or higher
 ```bash
 olxcli bf -f SAMPLE09.OLR  -c CG -c BCG -e E$ --vmin 60 
 ```
