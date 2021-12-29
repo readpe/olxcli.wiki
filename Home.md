@@ -1,1 +1,3 @@
-Welcome to the olxcli wiki!
+
+## Commands
+[busfault, bf](Bus-Faults-Command-(busfault,-bf))
