@@ -60,7 +60,7 @@ Fault reactance in Ohms.
 Threshold for fault to be considered cleared, default of 1.0 Amps.
 
 #### `--slow-threshold`
-Threshold for fault clearing to be flagged as *slow*, default 3.0s. 
+Threshold for fault clearing to be flagged as *slow*, default 3.0s. The cleared time is defined as the time which the total fault current falls below the `--cleared-threshold`.
 
 ### Examples
 Examples are provided for illustrative purposes, refer to the help menu using `--help` to get the most up to date information on command usage.
