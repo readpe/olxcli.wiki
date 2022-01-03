@@ -56,6 +56,12 @@ Fault resistance in Ohms.
 #### `-x, --reactance`
 Fault reactance in Ohms.
 
+#### `--cleared-threshold`
+Threshold for fault to be considered cleared, default of 1.0 Amps.
+
+#### `--slow-threshold`
+Threshold for fault clearing to be flagged as *slow*, default 3.0s. 
+
 ### Examples
 Examples are provided for illustrative purposes, refer to the help menu using `--help` to get the most up to date information on command usage.
  
